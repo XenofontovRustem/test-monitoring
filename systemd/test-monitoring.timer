@@ -1,0 +1,11 @@
+[Unit]
+Description=Run test monitoring every minute
+Requires=test-monitoring.service
+
+[Timer]
+OnBootSec=1min
+OnUnitActiveSec=1min
+AccuracySec=1s
+
+[Install]
+WantedBy=timers.target
